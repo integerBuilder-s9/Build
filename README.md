@@ -1,6 +1,6 @@
 # Build
 New file (21/07/2026)
-<video src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" controls width="100%">
-  Tarayıcınız video etiketini desteklemiyor.
-</video>
-<video src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" width="100%" autoplay loop muted playsinline></video>
+
+
+https://github.com/user-attachments/assets/5ae1d55f-58ea-4b4e-8da4-c0c8f2fd6f7a
+
