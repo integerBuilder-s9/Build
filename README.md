@@ -10,6 +10,13 @@ New file (21/07/2026)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 
+
+<!-- Depo Bilgileri -->
+![GitHub Stars](https://img.shields.io/github/stars/KULLANICI_ADI/REPO_ADI?style=flat-square)
+![GitHub Forks](https://img.shields.io/github/forks/KULLANICI_ADI/REPO_ADI?style=flat-square)
+![GitHub Issues](https://img.shields.io/github/issues/KULLANICI_ADI/REPO_ADI?style=flat-square)
+![GitHub License](https://img.shields.io/github/license/KULLANICI_ADI/REPO_ADI?style=flat-square)
+
 https://github.com/user-attachments/assets/a82dd375-ed1f-41ae-9edf-c7123cba43b4
 
 
